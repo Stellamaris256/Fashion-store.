@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="preconnect" href="http://fonts.goggleapis.com">
+     <link rel="preconnect" href="http://fonts.gstatic.com"crossorigin>
+     <link  href="http://fonts.goggleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Fashion Store</title>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+        <div class="nav-inner">
+            <a href="logo"><img src="img/flat-design-clothing-store-logo-design_23-2149496415.avif" alt="" width="100px" height="100px">StyleHub</a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#products">Shop</a>
+                <a href="#filters">Categories</a>
+
+                <button class="nav-btn" id="cartBtn" aria-label="Open cart"><i class="ri-shopping-cart-fill"></i><span id="cartCount">0</span></button>
+                <button class="nav-btn" id="loginBtn">Login</button>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span><span><span></span></span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <img src="img/istockphoto-684931302-1024x1024.jpg" alt="Fashion banner" class="hero-img" width="500px" height="">
+        <div class="hero-overlay">
+            <h1> Styles That Defines You</h1>
+            <P>Fresh fits for Mens, Women, and Kids.</P>
+            <a href="#products" class="btn cta">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- FEATURED CAROUSEL -->
+    <section class="section" id="featured">
+        <div class="section-head">
+            <h2>Featured</h2>
+        <div class="carousel-controls">
+            <button class="carousel-btn" id="prevSlide" aria-label="Previous"></button>
+            <button class="carousel-btn" id="nextSlide" aria-label="Next"></button> 
+        </div>
+         </div>
+
+         <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack">
+                <!-- Slides(featured items ) -->
+                 <article class="card slide" data-id="f1" data-name="Denim Jacket" data-price="22000" data-category="Men">
+                    <img src="img/Screenshot_20250830-224852[1].png" alt="Denim Jacket">
+                    <div class="card-body">
+                        <h3>Denim Jacket</h3>
+                        <p class="price">$22,000</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
+
+                 <article class="class slide" data-id="f2" data-name="Floral Dress" data-price="28500" data-category="Women">
+                    <img src="img/OIP.webp " alt="Floral Dress">
+                    <div class="card-body">
+                        <h3>Floral Dress</h3>
+                        <p class="price">$28,500</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
+
+                 <article class="class slide" data-id="f3" data-name="Kids Sneakers" data-price="12000" data-category="Kids">
+                    <img src="img/OIP (1).webp " alt="Kids Sneakers">
+                    <div class="card-body">
+                        <h3>Kids Sneakers</h3>
+                        <p class="price">$12,000</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
+ 
+                 <article class="class slide" data-id="f4" data-name="Leather Belt" data-price="6500" data-category="Accessories">
+                    <img src="img/OIP (2).webp" alt="Floral Dress">
+                    <div class="card-body">
+                        <h3>Leather Belt</h3>
+                        <p class="price">$6,500</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
+            </div>
+         </div>
+    </section>
+
+    <!-- FILTERS -->
+     <section class="section filters" id="filters">
+        <h2>Categories</h2>
+        <div class="filter-group">
+            <button class="chip active" data-filter="All">All</button>
+            <button class="chip" data-filter="Men">Men</button>
+            <button class="chip" data-filter="Women">Women</button>
+            <button class="chip" data-filter="Kids">Kids</button>
+            <button class="chip" data-filter="Accessories">Accessories</button>
+        </div>
+     </section>
+
+     <!-- PRODUCT GRID -->
+      <section class="section products" id="products">
+        <h2>Products</h2>
+        <div class="grid" id="productGrid">
+
+            <!-- Example product cards -->
+             <article class="card" data-id="p1" data-name="Classic Tee" data-price="8500" data-category="Men">
+                <img src="" alt="Classic Tee">
+                <div class="card-body">
+                    <h3>Classic Tee</h3>
+                    <p class="price">$8,500</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p2" data-name="High-Waist Jeans" data-price="19500" data-category="Women">
+                <img src="" alt="High-Waist Jeans">
+                <div class="card-body">
+                    <h3>High-Waist Jeans</h3>
+                    <p class="price">$19,500</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p3" data-name="Kids Hoodie" data-price="10000" data-category="Kids">
+                <img src="" alt="Kids Hoodie">
+                <div class="card-body">
+                    <h3>Kids Hoodie</h3>
+                    <p class="price">$10,000</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p4" data-name="Sunglasses" data-price="7500" data-category="Accessories">
+                <img src="" alt="Sunglasses">
+                <div class="card-body">
+                    <h3>Sunglasses</h3>
+                    <p class="price">$7,500</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p5" data-name="Polo Shirt" data-price="14000" data-category="Men">
+                <img src="" alt="Polo Shirt">
+                <div class="card-body">
+                    <h3>Polo Shirt</h3>
+                    <p class="price">$14,000</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p6" data-name="Summer Dress" data-price="26500" data-category="Women">
+                <img src="" alt="Summer Dress">
+                <div class="card-body">
+                    <h3>Summer Dress</h3>
+                    <p class="price">$26,500</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+
+             <article class="card" data-id="p7" data-name="Backpack" data-price="16500" data-category="Accessories">
+                <img src="" alt="Backpack">
+                <div class="card-body">
+                    <h3>Backpack</h3>
+                    <p class="price">$16,500</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+             </article>
+             </div>
+             </section>
+
+             <!-- Cart Modal -->
+            <div class="modal" id="cartModal" aria-hidden="true" role="dialog" aria-labelledby="cartTitle">
+                <div class="modal-content">
+                    <div class="modal-head">
+                        <h3 id="cartTitle">Your Cart</h3>
+                        <!-- <button class="icon-btn" id="closeCart">   WE HAVE NOT ADD</button> -->
+                    </div>
+
+                    <div id="cartItems" class="cart-items"></div>
+                    <div class="modal-foot">
+                        <p>Total: <strong id="cartTotal">$0</strong></p>
+                        <button class="btn outline" id="clearCart">Clear Cart</button>
+                        <button class="btn" id="checkoutBtn">Checkout</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOGIN/SIGNUP MODAL -->
+             <div class="modal" id="authModal" aria-hidden="true" role="dialog" aria-labelledby="authTitle">
+                <div class="modal-content auth">
+                    <div class="modal-head">
+                        <h3 id="authTitle">Login / Sign up</h3>
+                        <!-- <button class="icon-btn" id="closeAuth">  WE HAVE NOT ADD</button> -->
+                    </div>
+                    
+                    <form id="authForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Jane Doe" required>
+                            <small class="error" id="nameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="you@example.com" required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Min 6 characters" minlength="6" required>
+                            <small class="error" id="PasswordError"></small>
+                        </div>
+                        <button class="btn" type="submit">Submit</button>
+                    </form>
+                </div>
+             </div>
+
+             <footer class="footer">
+                <p><span id="year"></span>StyleHub. All rights reserved.</p>
+             </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ 
