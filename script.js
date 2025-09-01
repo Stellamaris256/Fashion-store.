@@ -114,20 +114,24 @@ let cart = [];
         });
     }));
 
-//     FEATURED CAROUSEL - auto-play + arrows using scroll snapping
-//     const track = $('#carousel|Track');
-//     const viewport = $('#carousel|viewport');
-//     const prev = $('#prevSlide');
-//     const next= $('#nextSlide');
+    // FEATURED CAROUSEL - auto-play + arrows using scroll snapping
+    const track = $('#carousel|Track');
+    const viewport = $('#carousel|viewport');
+    const prev = $('#prevSlide');
+    const next= $('#nextSlide');
 
-//     function slideBy(dir=1){
-//         const slide = document.querySelector('.slide');
-//         const step = slide?.clientWidth + 14 || 300; // card width +gap
-//         viewport.scrollBy({left: dir * step,behaviour: 'smooth'})
-//     }
-//     prev.addEventListener('click',( => slide(-1));
-//     next.addEventListener('click',( => slideBy(1))
-// )
+    function slideBy(dir=1){
+        const slide = document.querySelector('.slide');
+        const step = slide?.clientWidth + 14 || 300; // card width +gap
+        viewport.scrollBy({left: dir * step,behaviour: 'smooth'})
+    }
+    prev.addEventListener('click',() => slideBy(-1));
+    next.addEventListener('click',() => slideBy(1));
 
-// )
+    let auto = setInterval(() =>
+)
+
+)
+
+)
     
