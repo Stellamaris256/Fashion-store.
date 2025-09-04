@@ -13,14 +13,16 @@
     <!-- NAVBAR -->
     <header class="navbar" id="top">
         <div class="nav-inner">
-            <a href="logo"><img src="img/flat-design-clothing-store-logo-design_23-2149496415.avif" alt="" width="100px" height="100px">StyleHub</a>
+            <a href="logo"><img src="img/flat-design-clothing-store-logo-design_23-2149496415.avif" alt="" width="60px" height="60px"></a>
 
             <nav class="nav-links" id="navLinks">
                 <a href="#products">Shop</a>
                 <a href="#filters">Categories</a>
 
                 <button class="nav-btn" id="cartBtn" aria-label="Open cart"><i class="ri-shopping-cart-fill"></i><span id="cartCount">0</span></button>
-                <button class="nav-btn" id="loginBtn">Login</button>
+                <div class="login">
+                    <a href="#login"><button class="nav-btn">Login</button></a>
+                </div>
             </nav>
 
             <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span><span><span></span></span></span>
@@ -30,7 +32,7 @@
 
     <!-- HERO -->
     <section class="hero">
-        <img src="img/istockphoto-684931302-1024x1024.jpg" alt="Fashion banner" class="hero-img" width="500px" height="">
+        <!-- <img src="img/istockphoto-684931302-1024x1024.jpg" alt="Fashion banner" class="hero-img" width="500px" height=""> -->
         <div class="hero-overlay">
             <h1> Styles That Defines You</h1>
             <P>Fresh fits for Mens, Women, and Kids.</P>
@@ -86,6 +88,24 @@
                         <button class="btn add-to-cart">Add to Cart</button>
                     </div>
                  </article>
+
+                 <article class="class slide" data-id="f5" data-name="Heels" data-price="12000" data-category="Accessories">
+                    <img src="img/premium_photo-1676234844384-82e1830af724.avif" alt="Heels">
+                    <div class="card-body">
+                        <h3>Heels</h3>
+                        <p class="price">$12,000</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
+
+                 <article class="class slide" data-id="f4" data-name="Leather Belt" data-price="2000" data-category="Accessories">
+                    <img src="img/premium_photo-1672883551901-caa4758abba7.avif" alt="Shopping bag">
+                    <div class="card-body">
+                        <h3>Shopping bag</h3>
+                        <p class="price">$2,000</p>
+                        <button class="btn add-to-cart">Add to Cart</button>
+                    </div>
+                 </article>
             </div>
          </div>
     </section>
@@ -105,6 +125,7 @@
      <!-- PRODUCT GRID -->
       <section class="section products" id="products">
         <h2>Products</h2>
+        
         <div class="grid" id="productGrid">
 
             <!-- Example product cards -->
@@ -115,6 +136,7 @@
                     <p class="price">$8,500</p>
                     <button class="btn add-to-cart">Add to Cart</button>
                 </div>
+
              </article>
 
              <article class="card" data-id="p2" data-name="High-Waist Jeans" data-price="19500" data-category="Women">
@@ -191,37 +213,9 @@
             </div>
 
             <!-- LOGIN/SIGNUP MODAL -->
-             <div class="modal" id="authModal" aria-hidden="true" role="dialog" aria-labelledby="authTitle">
-                <div class="modal-content auth">
-                    <div class="modal-head">
-                        <h3 id="authTitle">Login / Sign up</h3>
-                        <button class="icon-btn" id="closeAuth"><i class="ri-close-fill"></i></button>
-                    </div>
-                    
-                    <form id="authForm" novalidate>
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" placeholder="Jane Doe" required>
-                            <small class="error" id="nameError"></small>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" placeholder="you@example.com" required>
-                            <small class="error" id="emailError"></small>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="password">Password</label>
-                            <input type="password" id="password" placeholder="Min 6 characters" minlength="6" required>
-                            <small class="error" id="PasswordError"></small>
-                        </div>
-                        <button class="btn" type="submit">Submit</button>
-                    </form>
-                </div>
-             </div>
-
              <footer class="footer">
+             
+            
                 <p><span id="year"></span>StyleHub. All rights reserved.</p>
              </footer>
 

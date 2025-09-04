@@ -27,111 +27,49 @@ hamburger.addEventListener('click',() =>{
 // YEAR
 $('#year').textContent = newDate().getFullYear();
 
-// CART STATE
-let cart = [];
-    const cartBtn = $('#cartBtn');
-    const cartCount = $('#cartCount');
-    const cartModal = $('#cartModal');
-    const cartItems = $('#cartItems');
-    const cartTotal = $('#cartTotal');
-
-    const openModal = m =>
-        m.classList.add('open');
-    const closeModal = m =>
-        m.classList.remove('open');
-
-    $
-    ('#closeCart').addEventListener('click',() => closeModal(cartModal));
-    $
-    ('#clearCart').addEventListener('click',() => {cart = [];renderCart();});
-
-    $
-    ('#checkoutBtn').addEventListener('click',() =>{
-        if(cart.length === 0) return alert('Your cart is empty.');
-        alert('Mock checkout complete!');
-        cart = []; renderCart()
-    })
-    
-    cartBtn.addEventListener('click',() => openModal(cartModal));
-
-    // ADD TO CART buttons
-    function bindAddToCart(scope=document){
-        $$('.add-to-cart',scope).forEach(btn  => {
-            btn.addEventListener('click',e =>{
-                const card = e.target.closet('.card');
-                const item = { 
-                    id:card.database.id,
-                    name:card.database.name,
-                    price:
-                    Number(card.dataset.price),category:card.dataset.category,
-                    img:$('img',card)?.src ||"" 
-                };
-                card.push(item);
-                renderCart();
-            });
-        });
-    }
-    bindAddToCart(document);
-
-    function renderCart(){
-        cartCount.textContent = cart.length;
-        cartItems.innerHTML = "";
-        let total = 0;
-        cart.forEach((item,idx) =>{
-            total += item.price;
-            const row = document.createElement('div');
-            row.className = 'cart-row';
-            row.innerHTML = 
-            '<div class="meta">
-                <img src="${item.img}" alt="${item-name}">
-                <div>
-                    <strong>${item.name}</strong>
-                    <div>${formatNGN(item.price)}</div>
-                </div>
-            </div>
-
-            <button class="icon-btn" data-index="${idx}">Remove</button>';
-            $('button',row).addEventListener('click',(e) =>{
-                const i = Number(e.current.Target.dataset.index);
-                cart.splice(i, 1);
-                renderCart();
-            });
-            cartItems.appendChild(row);
-        })
-        cartTotal.textContent = formatNGN(total);
-    }
-
-    // FILTERING
-    const filterChips = $$('chip');
-    const productCards = $$('#productGrid.card');
-    filterChips.forEach(chip => chip.addEventListener('click',() =>{
-        filterChips.forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        const cat = chip.dataset.filter;
-        productCards.forEach(card =>{
-            const show = (cat ==='All') || (card.dataset.category === cat)
-            card.style.display = show ? 'flex' : 'none'
-        });
-    }));
-
-    // FEATURED CAROUSEL - auto-play + arrows using scroll snapping
-    const track = $('#carousel|Track');
-    const viewport = $('#carousel|viewport');
-    const prev = $('#prevSlide');
-    const next= $('#nextSlide');
-
-    function slideBy(dir=1){
-        const slide = document.querySelector('.slide');
-        const step = slide?.clientWidth + 14 || 300; // card width +gap
-        viewport.scrollBy({left: dir * step,behaviour: 'smooth'})
-    }
-    prev.addEventListener('click',() => slideBy(-1));
-    next.addEventListener('click',() => slideBy(1));
-
-    let auto = setInterval(() =>
+function updateCart() {
+    cartCount.textContent = cart.length;
+    cartItems.innerHTML = cart
+    .map((items, index) =>
+    <div class="cart=it em">
+            <span>${items.name}  - $${items.price}</span>
+        </div>
 )
+.join("");
+const total = cart.reduce((sum,item) => sum + item.price,0);
+ cartTotal.textContent = '$$ {total.toFixed(2)}';
+}
 
-)
+function addToCart(name,price){
+    cart.push({name,price});
+    updateCart();
+}
 
-)
+function removeFromCart(index) {
+    cart.splice(index, 1);
+    updateCart()
+}
+
+// Attach event listeners to Add-To-Cart
+
+
+// Select the button element
+const toggleButton = document.getElementById("toggleButton")
+
+// Add a click event listener to the button
+toggleButton.addEventListener("click", function(){
+    document.body.classList.toggle('darkmode')
+
+    // Check the current background color
+    if (document.body.style.backgroundColor === "black"){
+        // Switch to light mode
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+
+}else {
+    // Switch to dark mode
+    document.body.style.backgroundColor = "black"
+    document.body.style.color = "white"
+}
+});
     

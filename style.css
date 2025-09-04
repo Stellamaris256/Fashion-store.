@@ -67,6 +67,7 @@ button{
     text-decoration: none;
     padding: 8px 10px;
     border-radius: 12px;
+    font-size: 20px;
 }
 
 .nav-links a :hover{
@@ -105,8 +106,12 @@ button{
 
 /* HERO */
 .hero{
+    background-image: linear-gradient(45deg, rgba(0, 0, 0, 0.582)), url(img/istockphoto-1660473214-1024x1024.jpg);
     position: relative;
     min-height: 60vh;
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-size: cover;
 }
 
 .hero-img{
@@ -128,20 +133,22 @@ button{
 }
 
 .hero-overlay h1{
-    font-size: clamp(28px,6vw,56px);
+    font-size: clamp(40px,7vw,60px);
     margin: 0 0 8px;
+    color: bla;
 }
 
 .hero-overlay p{
     margin: 0 0 18px;
-    color: black;
+    color: white;
+    font-size: 25px;
 }
 
 .btn{
     background: linear-gradient(135deg,var(--accent),var(--accent-2));
     border: 0;
     color: #fff;
-    padding: 10px 18px;
+    padding: 18px 20px;
     border-radius: 14px;
     cursor: pointer; 
     box-shadow: 0 10px 24px rgba(124, 92,255, 25);
@@ -209,6 +216,7 @@ button{
     justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
+    padding-top: 30px;
 }
 
 .chip{
@@ -223,6 +231,7 @@ button{
 .chip.active,.chip:hover{
     background: linear-gradient(135deg,rgba(124,92,255,2),rgba(24,182,246,.15));
     color: #fff;
+    
 }
 
 /* GRID */
@@ -231,6 +240,7 @@ button{
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
+    padding-top: 30px;
 }
 
 .card{
@@ -263,15 +273,16 @@ button{
     align-self: flex-start;
 }
 
+
 /* MODAL */
 .modal{
-    position:fixed;
+    position:relative;
     inset: 0;
     background: (0,0,0,5);
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 16px;
+    padding: 26px;
 }
 
 .modal-open{
@@ -285,6 +296,8 @@ button{
     max-width: 760px;
     width: 100%;
     padding: 16px;
+    z-index: 1;
+    position: fixed;
 }
 
 .modal-content.auth{
@@ -326,30 +339,8 @@ button{
     padding: 10px;
 }
 
-/* FORMS */
-.form-group{
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    margin-bottom: 12px;
-}
 
-input{
-    background-color: #0d1018;
-    border: 1px solid #2b3350;
-    color: #e9ecf1;
-    border-radius: 12px;
-    padding: 10px;
-}
 
-label{
-    color: #c9cfe2;
-}
-
-.error{
-    color: #ff7a7a;
-    height: 16px;
-}
 
 .footer{
     max-width: 1100px;

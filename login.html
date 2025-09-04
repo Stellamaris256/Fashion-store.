@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+
+    <div class="modal" id="authModal" aria-hidden="true" role="dialog" aria-labelledby="authTitle">
+                <div class="modal-content auth">
+                    <div class="modal-head">
+                        <h3 id="authTitle">Login / Sign up</h3>
+                        <button class="icon-btn" id="closeAuth"><i class="ri-close-fill"></i></button>
+                    </div>
+                    
+                    <form id="authForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Jane Doe" required>
+                            <small class="error" id="nameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="you@example.com" required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Min 6 characters" minlength="6" required>
+                            <small class="error" id="PasswordError"></small>
+                        </div>
+                        <button class="btn" type="submit">Submit</button>
+                    </form>
+                </div>
+             </div>
+
+    <!-- <button class="nav-btn" id="login">Login</button>
+    <div class="form">
+        <h2>Login here</h2>
+
+    </div> -->
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
